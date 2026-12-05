@@ -1,6 +1,6 @@
 {
   "name": "monipix-background-remover",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Isolate subjects and remove image backgrounds with transparent cutouts, custom hex fills, and studio backdrops via Monipix.",
   "contextFileName": "rules/GEMINI.md",
   "mcpServers": {

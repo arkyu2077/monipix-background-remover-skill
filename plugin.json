@@ -1,14 +1,14 @@
 {
-  "name": "monipix-background-remover",
+  "name": "monipix-bg-remover",
   "displayName": "Monipix Background Remover by Monipix",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Isolate subjects and remove image backgrounds with transparent cutouts, custom hex fills, and studio backdrops via Monipix.",
   "author": {
     "name": "Monipix",
     "url": "https://monipix.com"
   },
   "homepage": "https://monipix.com/tools/background-remover",
-  "repository": "https://github.com/arkyu2077/monipix-background-remover-skill",
+  "repository": "https://github.com/monipix/ai-background-remover-skill",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Remove the background from this product photo and export a clean transparent PNG cutout",
