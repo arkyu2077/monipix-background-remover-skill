@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "monipix-background-remover": {
+    "api": {
       "serverUrl": "https://background-remover.plugins.monipix.com/mcp"
     }
   }

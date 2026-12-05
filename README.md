@@ -8,12 +8,12 @@ Powered by **Monipix** Remote MCP (`https://background-remover.plugins.monipix.c
 
 ### Gemini CLI
 ```bash
-gemini extensions install https://github.com/arkyu2077/monipix-background-remover-skill
+gemini extensions install https://github.com/monipix/ai-background-remover-skill
 ```
 
 ### Google Antigravity
 ```bash
-agy plugin install https://github.com/arkyu2077/monipix-background-remover-skill
+agy plugin install https://github.com/monipix/ai-background-remover-skill
 ```
 
 ### Direct Remote MCP (Any MCP Client)
