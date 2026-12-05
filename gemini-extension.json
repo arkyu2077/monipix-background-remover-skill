@@ -1,0 +1,12 @@
+{
+  "name": "monipix-background-remover",
+  "version": "1.0.0",
+  "description": "Isolate subjects and remove image backgrounds with transparent cutouts, custom hex fills, and studio backdrops via Monipix.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "monipix-background-remover": {
+      "httpUrl": "https://background-remover.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}

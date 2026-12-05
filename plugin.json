@@ -1,0 +1,18 @@
+{
+  "name": "monipix-background-remover",
+  "displayName": "Monipix Background Remover by Monipix",
+  "version": "1.0.0",
+  "description": "Isolate subjects and remove image backgrounds with transparent cutouts, custom hex fills, and studio backdrops via Monipix.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/tools/background-remover",
+  "repository": "https://github.com/arkyu2077/monipix-background-remover-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Remove the background from this product photo and export a clean transparent PNG cutout",
+    "Isolate the person in this portrait with hair_fur refinement on a clean studio white backdrop",
+    "Open Background Remover Studio to browse backdrop presets, live credits, and recent cutouts"
+  ]
+}
